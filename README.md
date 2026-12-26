@@ -125,4 +125,4 @@ python3 -m unittest discover tests          # Python tests
 - Carnegie Mellon University, *Convex Optimization*, Fall 2013, lecture 16, "Penalty Methods".
 - S. Boyd and L. Vandenberghe, *Convex Optimization*, Cambridge University Press, 2004, chapter 11.
 
-The Vazirmatn font is included under the SIL Open Font License (`assets/Vazirmatn-OFL.txt`)
+The Vazirmatn font is included under the SIL Open Font License (`assets/Vazirmatn-OFL.txt`).
